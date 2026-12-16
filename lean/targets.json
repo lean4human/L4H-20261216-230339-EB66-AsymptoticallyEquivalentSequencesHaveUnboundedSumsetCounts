@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-230339-EB66-AsymptoticallyEquivalentSequencesHaveUnboundedSumsetCounts",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "1b4beba2c5681f39b797eec38448d89d98baf6b32855eece477b4296315bad8a",
+      "source": {
+        "revision": "e804af5446daebaa134e03b221d64bcb90a452ff",
+        "path": "README.md",
+        "sha256": "16957140b08cf6dab7583a69f1ed759d48f59df3728aabe289f09cd00055cc41",
+        "authors": [
+          "Paul Erdős",
+          "András Sárközy"
+        ],
+        "locator": "Erdős Problems entry 1145, main question, citing item 1.17 of Some of Paul’s favorite problems, Budapest, July 1999. The original booklet page was unavailable for verification.",
+        "prior_credit": "The Erdős Problems entry credits Paul Erdős and András Sárközy with the conjecture. T. F. Bloom’s entry supplies the available transcription. The Formal Conjectures authors recorded a Lean statement over sets of natural numbers that may include zero."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each nonnegative integer $n$, define the convolution of the indicator functions of $A$ and $B$ by\n\\[r_{A,B}(n)=\\left|\\{(a,b)\\in A\\times B : a+b=n\\}\\right|.\\]\nEach ordered pair with its first entry in $A$ and its second entry in $B$ contributes once.\n\nUnder the stated assumptions, must $\\limsup_{n\\to\\infty}r_{A,B}(n)=+\\infty$ hold? Equivalently, must the following hold?\n\\[\\forall M,N\\in\\mathbb{Z}_{\\ge 0}\\quad \\exists n\\in\\mathbb{Z}_{\\ge 0}\\quad \\bigl(n\\ge N \\land r_{A,B}(n)>M\\bigr).\\]",
+          "title": "The Erdős–Sárközy conjecture on unbounded sumset representations for asymptotically equivalent sequences",
+          "value": "The formal statement pins down how the two sequences are compared at the same index and how ordered representations are counted. It asks whether eventual coverage forces arbitrarily large counts beyond every threshold."
+        },
+        "zh": {
+          "statement": "对每个非负整数 $n$，将 $A$ 和 $B$ 的示性函数的卷积定义为\n\\[r_{A,B}(n)=\\left|\\{(a,b)\\in A\\times B : a+b=n\\}\\right|.\\]\n每个首项属于 $A$、次项属于 $B$ 的有序对恰好计一次。\n\n在所给假设下，是否一定有 $\\limsup_{n\\to\\infty}r_{A,B}(n)=+\\infty$？等价地，下式是否一定成立？\n\\[\\forall M,N\\in\\mathbb{Z}_{\\ge 0}\\quad \\exists n\\in\\mathbb{Z}_{\\ge 0}\\quad \\bigl(n\\ge N \\land r_{A,B}(n)>M\\bigr).\\]",
+          "title": "厄尔德什与萨尔科齐关于渐近等价数列的和集表示数无界猜想",
+          "value": "形式化命题明确按同一下标比较两列，并规定有序表示的计数方式。它询问和集覆盖充分大的整数时，是否在任意阈值之后都能找到表示数任意大的整数。"
+        }
+      }
+    }
+  }
 }
